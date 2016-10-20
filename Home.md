@@ -1,1 +1,1 @@
-K-Means Clustering is a useful method in statistical data analysis that has many practical applications.
+K-MeansGUI
